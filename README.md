@@ -1,4 +1,4 @@
-ython Calculator Project (Beginner Friendly)
+Python Calculator Project (Beginner Friendly)
 
 This is a simple Python project where I built a Calculator class and wrote pytest tests for it.
 The project also includes GitHub Actions CI to automatically run tests when I push code.
